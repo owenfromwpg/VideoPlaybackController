@@ -1,7 +1,7 @@
 {
   "applications": {
     "gecko": {
-      "id": "playbackSpeed-testing@local.dev",
+      "id": "playbackSpeed@waldemar.b",
       "strict_min_version": "60.0a1"
     }
   },
@@ -18,12 +18,12 @@
           "dark": "icons/icon.svg",
           "size": 19
         }],
-    "default_title": "Playback speed (testing)",
+    "default_title": "__MSG_extensionName__",
     "default_popup": "popup.html"
   },
    "description": "__MSG_extensionDescription__",
    "manifest_version": 2,
-   "name": "Playback speed (testing)",
+   "name": "__MSG_extensionName__",
    "default_locale": "en",
    "version": "1.4.5",
 	"icons": {
