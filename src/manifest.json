@@ -1,7 +1,7 @@
 {
   "applications": {
     "gecko": {
-      "id": "playbackSpeed@waldemar.b",
+      "id": "videoplaybackcontroller@owenfromwpg",
       "strict_min_version": "60.0a1",
       "data_collection_permissions": {
         "required": ["none"]
@@ -57,7 +57,7 @@
     },
 	"rateDefault": {
      "suggested_key": {
-      "default": "Alt+Shift+Up"
+      "default": "Ctrl+Shift+Up"
      },
 	 "description": "__MSG_resetSpeed__"
     },
