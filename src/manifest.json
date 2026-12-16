@@ -1,5 +1,5 @@
 {
-  "applications": {
+  "browser_specific_settings": {
     "gecko": {
       "id": "videoplaybackcontroller@owenfromwpg",
       "strict_min_version": "60.0a1",
