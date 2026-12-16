@@ -10,18 +10,7 @@
 	document.getElementById("noVideo").appendChild(customizeNo);
 
 	browser.storage.local.get("theme").then(db=>{
-		document.documentElement.className=db.theme;
-		if(db.theme==="auto"){
-			browser.theme.getCurrent().then(theme=>{
-				let autoStyle=document.createElement("style");
-				autoStyle.textContent=`
-				:root{
-					--background-color:${theme.colors.popup};
-					--text-color:${theme.colors.popup_text};
-				}`;
-				document.body.appendChild(autoStyle);
-			});
-		}
+		applyTheme(document.documentElement,db.theme);
 	});
 	browser.tabs.executeScript(null,{
 		allFrames: true,

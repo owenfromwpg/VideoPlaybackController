@@ -6,7 +6,7 @@
 	document.getElementById("optionsForm").addEventListener("change",saveOptions);
 	document.getElementById("addRow").addEventListener("click",addRow);
 	document.getElementById("addButton").addEventListener("click",addButton);
-	document.getElementById("theme").addEventListener("change",e=>{document.getElementById("popupPreview").className=e.target.value;});
+	document.getElementById("theme").addEventListener("change",e=>{applyTheme(document.getElementById("popupPreview"),e.target.value);});
 	translate();
 })();
 
@@ -47,7 +47,7 @@ function restoreOptions(){
 		document.getElementById("stepButton").value=db.stepButton;
 		document.getElementById("stepFast").value=db.stepFast;
 		document.getElementById("theme").value=db.theme;
-		document.getElementById("popupPreview").className=db.theme;
+		applyTheme(document.getElementById("popupPreview"),db.theme);
 		
 		db.popup.forEach(row=>{
 			let rowElm=document.createElement("div");
@@ -159,17 +159,6 @@ function restoreOptions(){
 			});
 		});
 
-		browser.theme.getCurrent().then(theme=>{
-			let autoStyle=document.createElement("style");
-			let popup_border=theme.colors.popup_border||"#d0d1d1";
-			autoStyle.textContent=`
-			.auto{
-				--background-color:${theme.colors.popup};
-				--text-color:${theme.colors.popup_text};
-				--popup-border:${popup_border};
-			}`;
-			document.body.appendChild(autoStyle);
-		});
 	}).then(()=>{
 		let itemsId=["plus","minus","open","range","current","playpause","customize","rewind","fastforward","loop","mute"];
 		itemsId.forEach(id=>{
