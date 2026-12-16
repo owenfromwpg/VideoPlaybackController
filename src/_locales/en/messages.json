@@ -1,9 +1,9 @@
 {
   "extensionName": {
-    "message": "Playback speed"
+    "message": "Video Playback Controller"
   },
   "extensionDescription": {
-    "message": "Control the speed of video playback."
+    "message": "Control the speed of your video."
   },
   "newTab": {
     "message": "Open video in new tab"
@@ -37,7 +37,7 @@
     "message": "Dark"
   },
   "autoTheme": {
-    "message": "Automatic"
+    "message": "System"
   },
   "slider": {
     "message": "Slider"
@@ -106,6 +106,6 @@
     "message": "Delete shortcut"
   },
   "howShortcut": {
-    "message": "How to change keyboard shortcuts?"
+    "message": "How do I change keyboard shortcuts?"
   }
 }
