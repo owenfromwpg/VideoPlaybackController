@@ -56,16 +56,7 @@ No data is collected or sent anywhere. Settings stay in your browser.
 - Automatic theme now follows Firefox's light/dark setting
 - Toolbar icon is visible on both light and dark toolbars
 - Simplified default popup layout and new default keyboard shortcuts
-- Updated manifest for current Firefox versions, including the data collection declaration
-- Updated unique add-on ID and name, so it can be installed separately from the original
-
-## Development
-
-1. Clone the repository.
-2. In Firefox, open `about:debugging#/runtime/this-firefox`.
-3. Click **Load Temporary Add-on** and choose `manifest.json` from the `src` folder.
-
-To build a package, run `npx web-ext build --source-dir src` from the repository root. Run `npx web-ext lint --source-dir src` to check it.
+- Updated for current Firefox versions
 
 ## Credits
 
