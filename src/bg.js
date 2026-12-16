@@ -10,7 +10,7 @@ function handleInstalled(details){
             stepRange:0.1,
             stepButton:0.25,
             stepFast:5,
-            popup:[["range","current"],["minus","plus"],[1,1.25,1.5,1.75,2],["playpause","mute","loop"],["open","customize"]],
+            popup:[["range","current"],[1,1.25,1.5,2,3],["playpause","minus","plus","mute","loop","customize"]],
         };
         browser.storage.local.get().then(result=>{
             const db=Object.assign({},defaultDB,result);
