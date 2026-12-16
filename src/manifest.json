@@ -2,7 +2,8 @@
   "applications": {
     "gecko": {
       "id": "playbackSpeed@waldemar.b",
-      "strict_min_version": "60.0a1"
+      "strict_min_version": "60.0a1",
+      "data_collection_permissions": { "required": ["none"] }
     }
   },
   "permissions": [
@@ -42,13 +43,13 @@
 	},
     "ratePlus": {
      "suggested_key": {
-      "default": "Alt+Shift+Right"
+      "default": "Ctrl+Shift+Period"
      },
 	 "description": "__MSG_increaseSpeed__"
     },
     "rateMinus": {
      "suggested_key": {
-      "default": "Alt+Shift+Left"
+      "default": "Ctrl+Shift+Comma"
      },
 	 "description": "__MSG_decreaseSpeed__"
     },
