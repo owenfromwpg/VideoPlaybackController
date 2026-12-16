@@ -5,7 +5,7 @@
 Control the speed of video and audio on any website, with a slider, preset buttons, keyboard shortcuts, and the current speed shown on the toolbar icon.
 
 > **This is a fork of [Playback speed](https://github.com/WaldiPL/playbackSpeed) by [WaldiPL](https://github.com/WaldiPL).**
-> The original has not been updated since 2021, so this version continues it with fixes and updates. All credit for the original extension goes to WaldiPL. Maintained by [YOUR NAME](https://github.com/YOURUSERNAME).
+> The original has not been updated since 2021, so this version continues it with fixes and updates. All credit for the original extension goes to WaldiPL. Maintained by owenfromwpg(https://github.com/owenfromwpg).
 
 ## Screenshot
 
